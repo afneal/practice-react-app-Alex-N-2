@@ -1,0 +1,41 @@
+.app-container {
+  text-align: center;
+  margin: auto;
+  padding: 0;
+  color: rgb(65, 65, 206);
+  display: grid;
+  justify-content: center;
+  
+
+}
+
+.header {
+  text-align: center;
+  margin-top: 0;
+  padding-top: 20px;
+  color: rgb(65, 65, 206);
+  font-family: "Quintessential", serif;
+  font-size: 50px;
+  
+  
+}
+
+body, html, #root {
+  margin: 0px;
+  height: 100%;
+  padding: 0;
+  display: grid;
+  width: 100%;
+}
+
+.card {
+  border: solid black; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  justify-content: left;
+  text-align: left;
+  line-height: 50px;
+  font-family: "Roboto", sans-serif;
+}
